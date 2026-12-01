@@ -1,8 +1,8 @@
 class Carn < Formula
   desc "Terminal UI for browsing local Claude and Codex session archives"
   homepage "https://github.com/rkuska/carn"
-  url "https://github.com/rkuska/carn/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "56a1378fdfee29ca3ea4fc9b9765a66df5e5ddd4e9e68e543ca8dd6826fc834a"
+  url "https://github.com/rkuska/carn/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "e2eacf1f192a1e109f57d5824395edf0062170dea8b792e5c987c17f393edbcb"
   license "GPL-3.0-only"
 
   depends_on "go" => :build
